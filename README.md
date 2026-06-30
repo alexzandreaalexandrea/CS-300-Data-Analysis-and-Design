@@ -1,0 +1,10 @@
+# CS-300-Data-Analysis-and-Design
+In these projects, I was building a small advising assistance tool that could load course data, organize it, and help academic advisors quickly look up course information. The main problems were choosing the right data structure to store the courses and then implementing the logic to sort, search, and display them efficiently. Project One focused on analyzing different data structures, and Project Two focused on turning that design into working C++ code.
+
+I approached the problem by comparing how different data structures behave in terms of runtime and memory. Understanding data structures matters because the wrong choice can make even simple tasks slow or complicated. After analyzing vectors, hash tables, and binary search trees, I chose the BST because it naturally keeps data sorted and supports efficient lookups. That decision shaped how I wrote the rest of the program.
+
+Most of the roadblocks came from debugging input handling and file loading. For example, the working directory caused the CSV file to fail to load, and using cin >> filename broke the menu loop because the filename contained spaces. I fixed these issues by switching to getLine() and placing the CSV file in the correct build directory. Breaking problems down and testing each part separately helped me move past the issues quickly.
+
+This project reinforced how important planning is before writing code. The pseudocode and runtime analysis from Project One made Project Two much easier because I already understood the structure of the solution. It also showed me how choosing the right data structure early on can simplify the entire program. I’m more intentional now about thinking through design decisions before coding.
+
+I focused more on writing clean, readable code with comments that explain the purpose of each section. I also separated logic into functions and kept the main loop simple, which makes the program easier to maintain. Using a BST made the sorting logic adaptable without extra work. Overall, I’m more aware of how structure, naming, and comments contribute to long term maintainability.
